@@ -40,7 +40,7 @@ Supports multilingual voice generation including:
 
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/multilingual-tts-generator.git
+git clone github.com/LuisMongeNarvaez/multilingual-tts-generator
 
 cd multilingual-tts-generator
 
